@@ -1,0 +1,607 @@
+{
+  "values": {
+    "logo": "OpenTherm Gateway",
+    "nav": {
+      "license": "Lisans",
+      "source": "Kaynak kod",
+      "help": "Yardım",
+      "issues": "Sorunlar ve sorular",
+      "releases": "Sürümler"
+    },
+    "units": {
+      "days": "g",
+      "hours": "sa",
+      "min": "dk",
+      "sec": "sn",
+      "dbm": "dBm",
+      "mhz": "MHz",
+      "kw": "kW",
+      "rpm": "dev/dk",
+      "ppm": "ppm",
+      "byte": "bayt",
+      "mbyte": "MB",
+      "liter": "L",
+      "gallon": "gal"
+    },
+    "button": {
+      "upgrade": "Güncelle",
+      "restart": "Yeniden başlat",
+      "save": "Kaydet",
+      "saved": "Kaydedildi",
+      "refresh": "Yenile",
+      "search": "Ara",
+      "close": "Kapat",
+      "restore": "Geri yükle",
+      "restored": "Geri yüklendi",
+      "backup": "Yedekle",
+      "wait": "Lütfen bekleyin...",
+      "uploading": "Yükleniyor...",
+      "success": "Başarılı",
+      "error": "Hata"
+    },
+    "index": {
+      "title": "OpenTherm Gateway",
+      "section": {
+        "network": "Ağ",
+        "system": "Sistem"
+      },
+      "system": {
+        "build": {
+          "title": "Derleme",
+          "version": "Sürüm",
+          "commit": "Commit",
+          "date": "Tarih",
+          "core": "Çekirdek",
+          "sdk": "SDK"
+        },
+        "uptime": "Çalışma süresi",
+        "memory": {
+          "heap": "Bellek (heap)",
+          "psram": "Bellek (PSRAM)",
+          "maxFreeBlock": "en büyük boş blok",
+          "min": "en az"
+        },
+        "board": "Kart",
+        "chip": {
+          "model": "Yonga",
+          "cores": "Çekirdek sayısı",
+          "freq": "frekans"
+        },
+        "flash": {
+          "size": "Flash boyutu"
+        },
+        "lastResetReason": "Son yeniden başlatma nedeni",
+        "coreDump": "Çekirdek dökümü"
+      }
+    },
+    "dashboard": {
+      "name": "Pano",
+      "title": "Pano - OpenTherm Gateway",
+      "section": {
+        "control": "Kontrol",
+        "states": "Durumlar",
+        "sensors": "Sensörler",
+        "diag": "OpenTherm teşhisi"
+      },
+      "thermostat": {
+        "heating": "Isıtma",
+        "dhw": "Sıcak su",
+        "currentTemp": "Şu an",
+        "enable": "Etkinleştir",
+        "turbo": "Turbo modu"
+      },
+      "notify": {
+        "fault": {
+          "title": "Kombi arıza durumunda!",
+          "note": "Kombiyi kontrol etmeniz ve arıza kodunun anlamı için kombinin belgelerine bakmanız önerilir:"
+        },
+        "diag": {
+          "title": "Kombi teşhis durumunda!",
+          "note": "Kombinizin bakıma ihtiyacı olabilir. Teşhis kodunun anlamı için kombinin belgelerine bakmanız önerilir:"
+        },
+        "reset": "Sıfırlamayı dene"
+      },
+      "states": {
+        "mNetworkConnected": "Ağ bağlantısı",
+        "mMqttConnected": "MQTT bağlantısı",
+        "mEmergencyState": "Acil durum modu",
+        "mExtPumpState": "Harici pompa",
+        "mCascadeControlInput": "Kaskad kontrol (giriş)",
+        "mCascadeControlOutput": "Kaskad kontrol (çıkış)",
+        "sConnected": "OpenTherm bağlantısı",
+        "sFlame": "Alev",
+        "sCoolingActive": "Soğutma",
+        "sCoolingSetpoint": "Soğutma ayar değeri",
+        "sFaultActive": "Arıza",
+        "sFaultCode": "Arıza kodu",
+        "sDiagActive": "Teşhis",
+        "sDiagCode": "Teşhis kodu",
+        "mHeatEnabled": "Isıtma etkin",
+        "mHeatBlocking": "Isıtma engellendi",
+        "mHeatOverheat": "Isıtma aşırı ısındı",
+        "mHeatFreezing": "Isıtma donma riski",
+        "sHeatActive": "Isıtma çalışıyor",
+        "mHeatSetpointTemp": "Isıtma ayar sıcaklığı",
+        "mHeatTargetTemp": "Isıtma hedef sıcaklığı",
+        "mHeatCurrTemp": "Isıtma güncel sıcaklığı",
+        "mHeatRetTemp": "Isıtma dönüş sıcaklığı",
+        "mHeatIndoorTemp": "Isıtma, iç ortam sıcaklığı",
+        "mHeatOutdoorTemp": "Isıtma, dış hava sıcaklığı",
+        "mDhwEnabled": "Sıcak su etkin",
+        "mDhwOverheat": "Sıcak su aşırı ısındı",
+        "sDhwActive": "Sıcak su çalışıyor",
+        "mDhwTargetTemp": "Sıcak su hedef sıcaklığı",
+        "mDhwCurrTemp": "Sıcak su güncel sıcaklığı",
+        "mDhwRetTemp": "Sıcak su dönüş sıcaklığı"
+      },
+      "sensors": {
+        "values": {
+          "temp": "Sıcaklık",
+          "humidity": "Nem",
+          "battery": "Pil",
+          "rssi": "RSSI"
+        }
+      }
+    },
+    "network": {
+      "title": "Ağ - OpenTherm Gateway",
+      "name": "Ağ ayarları",
+      "type": {
+        "title": "Bağlantı yöntemi",
+        "wifi": "Wi-Fi",
+        "ethernet": "Ethernet"
+      },
+      "section": {
+        "static": "Sabit ayarlar",
+        "ethernet": "Ethernet",
+        "wifi": "Wi-Fi",
+        "availableNetworks": "Kullanılabilir ağlar",
+        "staSettings": "Wi-Fi ağına bağlan",
+        "apSettings": "Yedek erişim noktası"
+      },
+      "scan": {
+        "pos": "#",
+        "info": "Bilgi",
+        "hiddenSsid": "Gizli ağın adını girin",
+        "empty": "Ağ bulunamadı",
+        "failed": "Ağ listesi alınamadı.",
+        "unavailable": "Ağ taraması yalnızca Wi-Fi modunda kullanılabilir."
+      },
+
+      "ethernet": {
+        "unavailable": "Bu yazılım derlemesi Ethernet'i desteklemiyor.",
+        "controller": "Denetleyici",
+        "w5500": "W5500 ayarları",
+        "lan8720": "LAN8720 ayarları",
+        "clk": "SPI CLK GPIO",
+        "mosi": "SPI MOSI GPIO",
+        "miso": "SPI MISO GPIO",
+        "cs": "SPI CS GPIO",
+        "irq": "IRQ GPIO",
+        "rst": "RST GPIO",
+        "phyAddr": "PHY adresi",
+        "clockMode": "RMII saati",
+        "mdc": "MDC GPIO",
+        "mdio": "MDIO GPIO",
+        "power": "Güç/sıfırlama GPIO",
+        "optional": "İsteğe bağlı"
+      },
+      "wifi": {
+        "ssid": "SSID",
+        "password": "Parola",
+        "channel": "Kanal",
+        "signal": "Sinyal",
+        "connected": "Bağlı"
+      },
+      "params": {
+        "hostname": "Cihaz adı (hostname)",
+        "dhcp": "DHCP kullan",
+        "mac": "MAC",
+        "ip": "IP",
+        "subnet": "Alt ağ maskesi",
+        "gateway": "Ağ geçidi",
+        "dns": "DNS",
+        "connection": "Bağlantı",
+        "connectionType": {
+          "ethernet": "Ethernet",
+          "wifi": "WiFi",
+          "wifi-ap": "WiFi AP",
+          "none": "Yok"
+        }
+      },
+      "sta": {
+        "channel": {
+          "note": "otomatik seçim için 0 girin"
+        }
+      }
+    },
+    "sensors": {
+      "title": "Sensör ayarları - OpenTherm Gateway",
+      "name": "Sensör ayarları",
+      "enabled": "Etkin",
+      "sensorName": {
+        "title": "Sensör adı",
+        "note": "Yalnızca şunları içerebilir: a-z, A-Z, 0-9, _ ve boşluk"
+      },
+      "purpose": "Kullanım amacı",
+      "purposes": {
+        "outdoorTemp": "Dış hava sıcaklığı",
+        "indoorTemp": "İç ortam sıcaklığı",
+        "heatTemp": "Isıtma, sıcaklık",
+        "heatRetTemp": "Isıtma, dönüş sıcaklığı",
+        "dhwTemp": "Sıcak su, sıcaklık",
+        "dhwRetTemp": "Sıcak su, dönüş sıcaklığı",
+        "dhwFlowRate": "Sıcak su, debi",
+        "exhaustTemp": "Baca gazı sıcaklığı",
+        "modLevel": "Modülasyon seviyesi (yüzde)",
+        "number": "Sayı (ham)",
+        "powerFactor": "Güç (yüzde)",
+        "power": "Güç (kW)",
+        "fanSpeed": "Fan hızı",
+        "co2": "CO2",
+        "pressure": "Basınç",
+        "humidity": "Nem",
+        "temperature": "Sıcaklık",
+        "notConfigured": "Ayarlanmadı"
+      },
+      "type": "Tür/kaynak",
+      "types": {
+        "otOutdoorTemp": "OpenTherm, dış hava sıcaklığı",
+        "otHeatTemp": "OpenTherm, ısıtma, sıcaklık",
+        "otHeatRetTemp": "OpenTherm, ısıtma, dönüş sıcaklığı",
+        "otDhwTemp": "OpenTherm, sıcak su, sıcaklık",
+        "otDhwTemp2": "OpenTherm, sıcak su, sıcaklık 2",
+        "otDhwFlowRate": "OpenTherm, sıcak su, debi",
+        "otCh2Temp": "OpenTherm, 2. devre, sıcaklık",
+        "otExhaustTemp": "OpenTherm, baca gazı sıcaklığı",
+        "otHeatExchangerTemp": "OpenTherm, eşanjör sıcaklığı",
+        "otPressure": "OpenTherm, basınç",
+        "otModLevel": "OpenTherm, modülasyon seviyesi",
+        "otCurrentPower": "OpenTherm, anlık güç",
+        "otExhaustCo2": "OpenTherm, baca gazı CO2",
+        "otExhaustFanSpeed": "OpenTherm, baca fanı hızı",
+        "otSupplyFanSpeed": "OpenTherm, hava besleme fanı hızı",
+        "otSolarStorageTemp": "OpenTherm, güneş enerjisi deposu sıcaklığı",
+        "otSolarCollectorTemp": "OpenTherm, güneş kolektörü sıcaklığı",
+        "otFanSpeedSetpoint": "OpenTherm, fan hızı ayar değeri",
+        "otFanSpeedCurrent": "OpenTherm, anlık fan hızı",
+        "otBurnerStarts": "OpenTherm, brülör çalışma sayısı",
+        "otDhwBurnerStarts": "OpenTherm, brülör çalışma sayısı (sıcak su)",
+        "otHeatingPumpStarts": "OpenTherm, pompa çalışma sayısı (ısıtma)",
+        "otDhwPumpStarts": "OpenTherm, pompa çalışma sayısı (sıcak su)",
+        "otBurnerHours": "OpenTherm, brülör çalışma saati",
+        "otDhwBurnerHours": "OpenTherm, brülör çalışma saati (sıcak su)",
+        "otHeatingPumpHours": "OpenTherm, pompa çalışma saati (ısıtma)",
+        "otDhwPumpHours": "OpenTherm, pompa çalışma saati (sıcak su)",
+        "otCoolingHours": "OpenTherm, soğutma çalışma saati",
+        "ntcTemp": "NTC sensör",
+        "dallasTemp": "DALLAS sensör",
+        "bluetooth": "BLE sensör",
+        "dht11": "DHT11 sensör",
+        "dht22": "DHT22 sensör",
+        "heatSetpointTemp": "Isıtma, ayar sıcaklığı",
+        "manual": "MQTT/API ile elle",
+        "notConfigured": "Ayarlanmadı"
+      },
+      "gpio": "GPIO",
+      "address": {
+        "title": "Sensör adresi",
+        "note": "DALLAS sensörlerin otomatik bulunması için varsayılan değerde bırakın; BLE cihazlar için MAC adresi gerekir"
+      },
+      "correction": {
+        "desc": "Değer düzeltme",
+        "offset": "Telafi (ofset)",
+        "factor": "Çarpan"
+      },
+      "filtering": {
+        "desc": "Değer filtreleme",
+        "enabled": {
+          "title": "Filtreleme etkin",
+          "note": "Grafiklerde çok fazla ani gürültü varsa yararlı olabilir. Kullanılan filtre \"hareketli ortalama\"dır."
+        },
+        "factor": {
+          "title": "Filtre katsayısı",
+          "note": "Değer ne kadar küçükse sayısal değerler o kadar yumuşak ve <u>yavaş</u> değişir."
+        }
+      }
+    },
+    "settings": {
+      "title": "Ayarlar - OpenTherm Gateway",
+      "name": "Ayarlar",
+      "section": {
+        "portal": "Portal ayarları",
+        "system": "Sistem ayarları",
+        "diag": "Teşhis",
+        "heating": "Isıtma ayarları",
+        "dhw": "Sıcak su ayarları",
+        "emergency": "Acil durum modu ayarları",
+        "equitherm": "Equitherm ayarları",
+        "pid": "PID ayarları",
+        "ot": "OpenTherm ayarları",
+        "mqtt": "MQTT ayarları",
+        "extPump": "Harici pompa ayarları",
+        "cascadeControl": "Kaskad kontrol ayarları"
+      },
+      "enable": "Etkinleştir",
+      "note": {
+        "restart": "Bu ayarlar değiştirildikten sonra değişikliklerin geçerli olması için cihaz yeniden başlatılmalıdır.",
+        "blankNotUse": "boş - kullanılmaz",
+        "bleDevice": "BLE cihazlar <u>yalnızca</u> BLE destekli bazı ESP32 kartlarıyla kullanılabilir!"
+      },
+      "temp": {
+        "min": "En düşük sıcaklık",
+        "max": "En yüksek sıcaklık"
+      },
+      "avgType": {
+        "mean": "Ortalama sıcaklık",
+        "min": "En düşük sıcaklık",
+        "max": "En yüksek sıcaklık"
+      },
+      "maxModulation": "En yüksek modülasyon seviyesi",
+      "ohProtection": {
+        "title": "Aşırı ısınma koruması",
+        "desc": "<b>Not:</b> Kombinin kendi aşırı ısınma koruması çalışmıyorsa ya da doğru çalışmıyorsa ve tesisat suyu kaynıyorsa bu özellik yararlı olabilir. Kapatmak için <b>üst</b> ve <b>alt</b> sıcaklığı 0 yapın.",
+        "highTemp": {
+          "title": "Üst sıcaklık eşiği",
+          "note": "Brülörün zorla kapatılacağı eşik"
+        },
+        "lowTemp": {
+          "title": "Alt sıcaklık eşiği",
+          "note": "Brülörün yeniden çalışabileceği eşik"
+        }
+      },
+      "freezeProtection": {
+        "title": "Donma koruması",
+        "desc": "Tesisat suyu ya da iç ortam sıcaklığı <b>alt sıcaklığın</b> altına düşerse ısıtma zorla açılır.",
+        "highTemp": {
+          "title": "Üst sıcaklık eşiği",
+          "note": "Donma koruması devreye girdikten sonra sistemin normal moda döndüğü eşik"
+        },
+        "lowTemp": {
+          "title": "Alt sıcaklık eşiği",
+          "note": "Isıtmanın zorla açıldığı eşik"
+        }
+      },
+      "portal": {
+        "login": "Kullanıcı adı",
+        "password": "Parola",
+        "auth": "Kimlik doğrulama iste",
+        "mdns": "mDNS kullan",
+        "apiToken": {
+          "title": "API belirteci",
+          "note": "Parolasız API erişimi içindir. 32 karakterlik bir belirteci elle girebilir ya da <b>Yenile</b> ile üretebilirsiniz.<br />Belirteç <code>Authorization: Bearer &lt;token&gt;</code> başlığında gönderilir.",
+          "refreshConfirm": "Geçerli belirteç çalışmayı bırakacak. Devam edilsin mi?"
+        }
+      },
+      "system": {
+        "unit": "Birim sistemi",
+        "metric": "Metrik <small>(santigrat, litre, bar)</small>",
+        "imperial": "Emperyal <small>(fahrenhayt, galon, psi)</small>",
+        "statusLedGpio": "Durum LED'i GPIO",
+        "logLevel": "Kayıt düzeyi",
+        "serial": {
+          "enable": "Seri port etkin",
+          "baud": "Seri port hızı (baud)"
+        },
+        "webSerial": {
+          "enable": "WebSerial etkin"
+        },
+        "ntp": {
+          "server": "NTP sunucusu",
+          "timezone": "Saat dilimi",
+          "timezonePresets": "Hazır ayar seçin..."
+        }
+      },
+      "heating": {
+        "hyst": {
+          "title": "Histerezis",
+          "desc": "Histerezis, ayarlanan iç ortam sıcaklığını korumak için yararlıdır («Equitherm» ve/veya «PID» kullanılırken). <code>güncel iç ortam > hedef + değer</code> olduğunda ısıtmayı zorla kapatır, <code>güncel iç ortam < (hedef - değer)</code> olduğunda açar.",
+          "value": "Değer <small>(derece)</small>"
+        },
+        "turboFactor": "Turbo modu katsayısı",
+        "indoorTempAvgType": {
+          "title": "İç ortam sıcaklığı ortalama türü",
+          "desc": "İki ya da daha fazla iç ortam sıcaklık sensörü kullanılırken yararlı olabilir («Equitherm» ve/veya «PID» kullanılırken)."
+        },
+        "outdoorTempAvgType": {
+          "title": "Dış hava sıcaklığı ortalama türü",
+          "desc": "İki ya da daha fazla dış hava sıcaklık sensörü kullanılırken yararlı olabilir («Equitherm» kullanılırken)."
+        }
+      },
+      "emergency": {
+        "desc": "Acil durum modu, «PID» ya da «Equitherm» tesisat suyu ayar sıcaklığını hesaplayamadığında kendiliğinden devreye girer:<br />- «Equitherm» etkinse ve dış hava sıcaklık sensörünün bağlantısı kesilmişse;<br />- «PID» ya da <i>«Kombinin kendi ısıtma kontrolü»</i> OT seçeneği etkinse ve iç ortam sıcaklık sensörünün bağlantısı kesilmişse.<br /><b>Not:</b> Ağ ya da MQTT arızasında <i>«MQTT/API ile elle»</i> türündeki sensörler BAĞLI DEĞİL durumuna geçer.",
+        "target": {
+          "title": "Hedef sıcaklık"
+        },
+        "thresholdTime": "Durum değişikliği gecikmesi <small>(sn)</small>",
+        "note": "<b>Önemli:</b> <i>«Kombinin kendi ısıtma kontrolü»</i> OT seçeneği etkinse <u>hedef iç ortam sıcaklığı</u>.<br />Diğer tüm durumlarda <u>hedef tesisat suyu sıcaklığı</u>."
+      },
+      "equitherm": {
+        "slope": {
+          "title": "Eğim",
+          "note": "Isı kaybı telafisi. Ana ayar parametresidir."
+        },
+        "exponent": {
+          "title": "Üs",
+          "note": "Radyatör verimi. Tipik değerler: <code>1.1</code> - yerden ısıtma, <code>1.2</code> - döküm radyatör, <code>1.3</code> - panel radyatör, <code>1.4</code> - konvektör."
+        },
+        "shift": {
+          "title": "Kaydırma",
+          "note": "Ek ısı kayıplarını (örneğin borularda) ya da ek ısı kaynaklarını telafi eder."
+        },
+        "targetDiffFactor": {
+          "title": "T katsayısı",
+          "note": "PID etkinse kullanılmaz. Ayar değerine hedef ile güncel iç ortam sıcaklığı arasındaki farkı ekler: <code>setpoint = setpoint + ((target - indoor) * T)</code>."
+        },
+        "chart": {
+          "targetTemp": "Hedef iç ortam sıcaklığı",
+          "setpointTemp": "Tesisat suyu sıcaklığı",
+          "outdoorTemp": "Dış hava sıcaklığı"
+        }
+      },
+      "pid": {
+        "p": "P katsayısı",
+        "i": "I katsayısı",
+        "d": "D katsayısı",
+        "dt": "DT <small>(saniye)</small>",
+        "limits": {
+          "title": "Sınırlar",
+          "note": "<b>Önemli:</b> «Equitherm» ve «PID» birlikte kullanıldığında en düşük ve en yüksek sıcaklık, «Equitherm» sonuç sıcaklığı üzerindeki etkiyi sınırlar.<br />Örneğin en düşük sıcaklık -15, en yüksek sıcaklık 15 ise nihai tesisat suyu ayar sıcaklığı <code>equitherm_result - 15</code> ile <code>equitherm_result + 15</code> arasında olur."
+        },
+        "deadband": {
+          "title": "Ölü bant",
+          "note": "Ölü bant, hedef sıcaklığın çevresinde PID düzenlemesinin daha az etkin olduğu aralıktır. Bu aralıkta algoritma, küçük dalgalanmalara aşırı tepki vermemek için etkisini azaltabilir ya da ayarlamayı durdurabilir.<br /><br />Örneğin hedef sıcaklık 22°, alt eşik 1.0 ve üst eşik 0.5 ise ölü bant 21° ile 22.5° arasında çalışır. I katsayısı 0.0005 ve I çarpanı 0.05 ise ölü bant içinde I katsayısı şu olur: <code>0.0005 * 0.05 = 0.000025</code>",
+          "p_multiplier": "P katsayısı çarpanı",
+          "i_multiplier": "I katsayısı çarpanı",
+          "d_multiplier": "D katsayısı çarpanı",
+          "thresholdHigh": "Üst eşik",
+          "thresholdLow": "Alt eşik"
+        }
+      },
+      "ot": {
+        "disablingAction": {
+          "title": "Devre kapatma eylemi",
+          "desc": "Seçilen eylem, aşırı ısınma dahil devre her kapatıldığında uygulanır.<br />Bazı kombiler devre kapatıldığında sirkülasyon pompasını durdurur. Bu durumda pompanın ardıl çalışması doğru işlesin diye hedef sıcaklığı <b>0</b> yapmayı deneyebilirsiniz.",
+          "heating": "Isıtma devresi",
+          "dhw": "Sıcak su devresi",
+          "ch2": "2. devre",
+          "off": "Yalnızca devreyi kapat",
+          "zeroSetpoint": "Hedef sıcaklığı <b>0</b> yap",
+          "offAndZeroSetpoint": "Devreyi kapat ve hedef sıcaklığı <b>0</b> yap"
+        },
+        "advanced": "Gelişmiş ayarlar",
+        "inGpio": "Giriş GPIO",
+        "outGpio": "Çıkış GPIO",
+        "ledGpio": "RX LED GPIO",
+        "memberId": "Master üye kimliği",
+        "flags": "Master bayrakları",
+        "minPower": {
+          "title": "En düşük kombi gücü <small>(kW)</small>",
+          "note": "Bu değer, kombinin %0-1 modülasyon seviyesindeki gücüdür. Genellikle kombinin teknik özelliklerinde \"en düşük faydalı ısı gücü\" olarak yer alır."
+        },
+        "maxPower": {
+          "title": "En yüksek kombi gücü <small>(kW)</small>",
+          "note": "<b>0</b> - otomatik algılamayı dener. Genellikle kombinin teknik özelliklerinde \"en yüksek faydalı ısı gücü\" olarak yer alır."
+        },
+        "options": {
+          "title": "Seçenekler (ek ayarlar)",
+          "desc": "Seçenekler kombinin çalışma mantığını değiştirebilir. Seçeneklerin hepsi protokolde belgelenmediği için aynı seçenek farklı kombilerde farklı sonuç verebilir.<br /><b>Not:</b> Her şey düzgün çalışıyorsa bir şeyi değiştirmeye gerek yoktur.",
+          "dhwSupport": "Sıcak su desteği",
+          "coolingSupport": "Soğutma desteği",
+          "summerWinterMode": "Yaz/kış modu",
+          "heatingStateToSummerWinterMode": "Isıtma durumunu yaz/kış modu olarak kullan",
+          "ch2AlwaysEnabled": "2. devre her zaman etkin",
+          "heatingToCh2": "Isıtmayı 2. devreye kopyala",
+          "dhwToCh2": "Sıcak suyu 2. devreye kopyala",
+          "dhwBlocking": "Sıcak su engelleme",
+          "dhwStateAsDhwBlocking": "Sıcak su durumunu sıcak su engelleme olarak kullan",
+          "maxTempSyncWithTargetTemp": "En yüksek ısıtma sıcaklığını hedef sıcaklıkla eşitle",
+          "getMinMaxTemp": "En düşük/en yüksek sıcaklığı kombiden al",
+          "ignoreDiagState": "Teşhis durumunu yok say",
+          "autoFaultReset": "Arızayı otomatik sıfırla <small>(önerilmez!)</small>",
+          "autoDiagReset": "Teşhisi otomatik sıfırla <small>(önerilmez!)</small>",
+          "setDateAndTime": "Kombide tarih ve saati ayarla",
+          "immergasFix": "Immergas kombiler için düzeltme",
+          "alwaysSendIndoorTemp": "Güncel iç ortam sıcaklığını kombiye gönder"
+        },
+        "nativeOTC": {
+          "title": "Kombinin kendi OTC modu",
+          "note": "<u>YALNIZCA</u> kombi OTC modundaysa çalışır: kombi hedef iç ortam sıcaklığını ister ve kabul eder, tesisat suyu sıcaklığını kendi eğrilerine göre kendisi ayarlar. PID ve Equitherm ile birlikte kullanılamaz."
+        }
+      },
+      "mqtt": {
+        "haDiscovery": "HomeAssistant otomatik keşfi",
+        "haDiscoveryPrefix": "HomeAssistant keşif ön eki",
+        "server": "Sunucu",
+        "port": "Port",
+        "user": "Kullanıcı",
+        "password": "Parola",
+        "prefix": {
+          "title": "Cihaz ön eki",
+          "note": "Her cihaza özgü MQTT konu (topic) ön eki"
+        },
+        "interval": {
+          "title": "Yayın aralığı",
+          "note": "Değerlerin değişmese bile zorla yayımlanma aralığı (saniye)"
+        }
+      },
+      "extPump": {
+        "use": "Harici pompa kullan",
+        "gpio": "Röle GPIO",
+        "invertState": "GPIO durumunu ters çevir",
+        "postCirculationTime": "Ardıl sirkülasyon süresi <small>(dk)</small>",
+        "antiStuckInterval": "Sıkışma önleme aralığı <small>(gün)</small>",
+        "antiStuckTime": "Sıkışma önleme süresi <small>(dk)</small>"
+      },
+      "cascadeControl": {
+        "input": {
+          "desc": "Isıtmayı yalnızca başka bir kombi arızalandığında açmak için kullanılabilir. Diğer kombinin denetleyicisi arıza durumunda GPIO girişinin durumunu değiştirmelidir.",
+          "enable": "Giriş etkin",
+          "gpio": "GPIO",
+          "invertState": "GPIO durumunu ters çevir",
+          "thresholdTime": "Durum değişikliği gecikmesi <small>(sn)</small>"
+        },
+        "output": {
+          "desc": "Başka bir kombiyi <u>röle üzerinden</u> çalıştırmak için kullanılabilir.",
+          "enable": "Çıkış etkin",
+          "gpio": "GPIO",
+          "invertState": "GPIO durumunu ters çevir",
+          "thresholdTime": "Durum değişikliği gecikmesi <small>(sn)</small>",
+          "events": {
+            "desc": "Olaylar",
+            "onFault": "Arıza durumu etkinse",
+            "onLossConnection": "OpenTherm bağlantısı koparsa",
+            "onEnabledHeating": "Isıtma etkinse"
+          }
+        }
+      }
+    },
+    "logs": {
+      "title": "Kayıtlar - OpenTherm Gateway",
+      "name": "Kayıtlar",
+      "desc": "Gerçek zamanlı cihaz kayıtları.",
+      "status": {
+        "connecting": "Bağlanıyor...",
+        "connected": "Bağlı",
+        "disconnected": "Bağlantı kesildi"
+      },
+      "autoscroll": "Otomatik kaydır",
+      "limitHistory": "En fazla 1000 kayıt tut",
+      "historyNote": "Sınırsız geçmiş tarayıcıda daha fazla bellek kullanır. İndirilen dosya, filtrenin gizledikleri dahil tutulan tüm kayıtları içerir.",
+      "filter": "Filtre",
+      "search": {
+        "title": "Ara",
+        "previous": "Önceki",
+        "next": "Sonraki"
+      },
+      "level": {
+        "note": "Düzey, cihazın kayıt tutmasına (Seri ve WebSerial) uygulanır. Aşağıdaki filtre yalnızca görünümü değiştirir.",
+        "loadError": "Kayıt düzeyi yüklenemedi. İsteği yeniden deneyin.",
+        "saveError": "Kayıt düzeyi kaydedilemedi. Bağlantıyı kontrol edip yeniden deneyin."
+      },
+      "clear": "Temizle",
+      "download": "Kayıtları indir"
+    },
+    "upgrade": {
+      "title": "Güncelleme - OpenTherm Gateway",
+      "name": "Güncelleme",
+      "section": {
+        "backupAndRestore": {
+          "title": "Yedekleme ve geri yükleme",
+          "desc": "Bu bölümde TÜM ayarların yedeğini kaydedebilir ve geri yükleyebilirsiniz."
+        },
+        "upgrade": {
+          "title": "Güncelleme",
+          "desc": "Bu bölümde cihazınızın yazılımını (firmware) ve dosya sistemini güncelleyebilirsiniz.<br />Son sürümler, proje deposunun <a href=\"https://github.com/Laxilef/OTGateway/releases\" target=\"_blank\">Sürümler sayfasından</a> indirilebilir."
+        }
+      },
+      "note": {
+        "disclaimer1": "Dosya sistemi güncellemesi, ağ ayarları dışındaki TÜM ayarları varsayılana döndürür! Güncellemeden ÖNCE yedek alın.",
+        "disclaimer2": "Başarılı bir güncellemeden sonra cihaz 15 saniye içinde kendiliğinden yeniden başlar."
+      },
+      "settingsFile": "Ayar dosyası",
+      "fw": "Yazılım (firmware)",
+      "fs": "Dosya sistemi"
+    }
+  }
+}

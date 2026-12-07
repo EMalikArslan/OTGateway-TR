@@ -1,3 +1,5 @@
+> **Türkçe:** [README.tr.md](README.tr.md). This is a fork of [Laxilef/OTGateway](https://github.com/Laxilef/OTGateway) that adds a Turkish web interface locale and a Turkish guide; the firmware itself is unchanged.
+
 <div align="center">
 
    [![GitHub version](https://img.shields.io/github/release/Laxilef/OTGateway.svg)](https://github.com/Laxilef/OTGateway/releases)
